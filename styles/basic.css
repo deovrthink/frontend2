@@ -5,7 +5,7 @@
 body {
     margin: 0;
     font-family: "Lato", sans-serif;
-    background-color: --co-white;
+    background-color: var(--co-white);
 }
 
 ul {

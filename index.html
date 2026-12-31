@@ -11,6 +11,7 @@ rel="stylesheet">
     <link rel="icon" href="assets/favicon.png" type="image/png">
     <title>Document</title>
 </head>
+
 <body>
     <header class="header" aria-label="header">
         <div class="container">
@@ -44,13 +45,48 @@ rel="stylesheet">
         </div>
     </header>
 
+    <div class="mobile-nav" aria-label="mobile__nav-menu">
+        <label for="mobile__nav-toggler" aria-label="onn_nav-menu">
+            <svg class="mobile__nav-burger" aria-label="burger-icon">
+                <use href="assets/sprites.svg#nav-menu_on-id"></use>
+                </svg>
+        </label>
+
+        <input type="checkbox" name="toggler" id="mobile__nav-toggler" class="mobile__nav-toggler">
+
+         <nav class="mobile__nav-menu" aria-label="mobile nav menu">
+                    <ul class="mobile__nav-list" aria-label="mobile nav list">
+                        <li class="mobile__nav-item">
+                            <a href="#about-id" class="mobile__nav-link">Why Alivio</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#success-id" class="mobile__nav-link">Solutions</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#product-id" class="mobile__nav-link">Community</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#footer-id" class="mobile__nav-link">Pricing</a>
+                        </li>
+                    </ul>
+                </nav>
+
+           <label for="mobile__nav-toggler" class="mobile__nav-close" aria-label="Close menu">
+            <svg width="35" height="35" aria-hidden="true">
+            <use href="assets/sprites.svg#nav-menu_off-id"></use>
+    </svg>
+</label>
+        </label>
+
+    </div>
+
     <main  aria-label="main">
         <section class="hero" aria-label="hero section" id="hero-id">
             <div class="container">
                 <div class="hero__content">
                 <h1 class="hero__title">Be aware, Manage well</h1>
                     <p class="hero__desc">Everyone experiences stress in different ways. Let Alivio guide you, in a personalized journal experience, to overcome your stress.</p>
-                    <button type="button" class="btn">Find Your Way</button>
+                    <button type="button" class="btn new__btn">Find Your Way</button>
                 </div>
             </div>
         </section>

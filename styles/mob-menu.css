@@ -1,0 +1,79 @@
+.mobile-nav {
+    display: none;
+    position: absolute;
+    top: 25px;
+    left: 15px;
+    z-index: 100;
+}
+
+.mobile__nav-burger {
+    width: 33px;
+    height: 33px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.mobile__nav-toggler {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+
+.mobile__nav-menu {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    padding: 50px 30px 10px;
+    background-color: var(--co-dark-green);
+    color: var(--co-white);
+    translate: -100% 0;
+    visibility: hidden;
+    transition: translate .33s, visibility .33s;
+}
+
+.mobile__nav-toggler:checked ~ .mobile__nav-menu {
+    translate: 0;
+    visibility: visible;
+}
+
+.mobile__nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    row-gap: 30px;
+}
+
+.mobile__nav-item {
+}
+
+.mobile__nav-link {
+    font-size: 30px;
+}
+
+.mobile__nav-link:hover {
+    color: var(--co-white);
+}
+
+.header__nav-item {
+}
+
+.mobile__nav-toggler:checked ~ .mobile__nav-close {
+    display: block;
+}
+
+.mobile__nav-close {
+    display: none;
+    position: fixed;
+    top: 25px;
+    left: 15px;
+    z-index: 101;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .mobile-nav {
+        display: block;
+    }
+}

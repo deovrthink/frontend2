@@ -31,7 +31,13 @@
     height: 65px;
 }
 
-@medeia (max-width: 768px) {
+.new__btn {
+    border-radius: 10px;
+    font-size: 22px;
+   
+}
+
+@media (max-width: 768px) {
     .hero {
     height: 700px;
 }
